@@ -1,0 +1,5 @@
+interface:
+  display_name: "Park"
+  short_description: "Continue one idea, keep the others as tickets"
+policy:
+  allow_implicit_invocation: false
