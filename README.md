@@ -9,6 +9,14 @@ Both use skills from [mattpocock/skills](https://github.com/mattpocock/skills): 
 
 [Coding agent pro tips](coding-agent-pro-tips.md) is a short list of habits that save tokens and time.
 
+## Prompts
+
+Copy one into a chat and fill in the parts in braces.
+
+- **[Prompt writing](prompts/prompt-writing.md)**: write or improve a prompt.
+- **[Reddit research](prompts/reddit-research.md)**: answer a question from people's direct experience, then check the facts.
+- **[Community search](prompts/community-search.md)**: look deeper at the products from a first comparison.
+
 ## Install
 
 ```bash
