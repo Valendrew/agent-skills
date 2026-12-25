@@ -7,6 +7,8 @@ Two skills I use with Claude Code and Codex.
 
 Both use skills from [mattpocock/skills](https://github.com/mattpocock/skills): `park` calls `grilling`, `codex` reads `handoff`.
 
+[Coding agent pro tips](coding-agent-pro-tips.md) is a short list of habits that save tokens and time.
+
 ## Install
 
 ```bash
